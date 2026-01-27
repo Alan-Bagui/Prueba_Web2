@@ -1,21 +1,20 @@
 # Application Web Design
 
 ## Student Information
-- **Name:** __________________________  
-- **Registration Number:** __________________________  
-- **Degree:** __________________________  
-- **Semester:** __________________________  
+- **Name:** Alan Santiago Alvaardo Franco
+- **Registration Number:** 2956906 
+- **Semester:** 5 Semester 
 
 ## Subject Information
 - **Subject:** Application Web Design  
-- **Professor:** __________________________  
+- **Professor:**  Luis Fernando Buelna Ugalde
 
 ## What is Markdown?
 
 Markdown is a lightweight markup language used to format text in a simple and readable way.  
 It allows users to create structured documents using plain text with special symbols for titles, lists, links, and emphasis.
 
-Markdown is commonly used in:
+## Markdown is commonly used in:
 - Documentation files (such as README.md)
 - GitHub repositories
 - Blogs and technical notes
