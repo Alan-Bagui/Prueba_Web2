@@ -3,7 +3,7 @@
 ## Student Information
 - **Name:** Alan Santiago Alvaardo Franco
 - **Registration Number:** 2956906 
-- **Semester:** 5 Semester 
+- **Semester:** 5th Semester 
 
 ## Subject Information
 - **Subject:** Application Web Design  
