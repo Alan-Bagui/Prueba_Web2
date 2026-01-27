@@ -3,7 +3,7 @@
 ## Student Information
 - **Name:** Alan Santiago Alvarado Franco
 - **Registration Number:** 2956906
-- **Semester:** 6th Semester 
+- **Semester:** 5th Semester 
 
 ## Subject Information
 - **Subject:** Application Web Design  
@@ -31,11 +31,11 @@ Markdown provides different tagging options to format text in a simple way:
 ### Heading 3
 
 
-### Bold and Italic
+## Bold and Italic
 **Bold text**
 *Italic text*
 
-### Lists
+## Lists
 
 Unordered list:
 - Apple
@@ -47,13 +47,13 @@ Ordered list:
 2. Second
 3. Third
 
-### Links
+## Links
 [GitHub](https://github.com)
 
-### Images
+## Images
 ![Logo](image.png)
 
-### Code
+## Code
 
 Inline code:
 `git status`
@@ -84,3 +84,5 @@ git branch -d new-branch
 ### Check status:
 ```bash
 git status
+
+
