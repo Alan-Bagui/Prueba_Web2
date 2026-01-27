@@ -1,13 +1,13 @@
 # Application Web Design
 
 ## Student Information
-- **Name:** Alan Santiago Alvaardo Franco
-- **Registration Number:** 2956906 
+- **Name:** Alan Santiago Alvarado Franco
+- **Registration Number:** 2956906
 - **Semester:** 5th Semester 
 
 ## Subject Information
 - **Subject:** Application Web Design  
-- **Professor:**  Luis Fernando Buelna Ugalde
+- **Professor:**  
 
 ## What is Markdown?
 
@@ -20,4 +20,67 @@ It allows users to create structured documents using plain text with special sym
 - Blogs and technical notes
 
 Its main advantage is that it is easy to read and write without needing complex formatting tools.  
-Markdown helps developers and students keep their projects organized and well documented.
+
+## Markdown Tagging Options
+Markdown provides different tagging options to format text in a simple way:
+
+### Headings
+```md
+# Heading 1
+## Heading 2
+### Heading 3
+
+
+### Bold and Italic
+**Bold text**
+*Italic text*
+
+### Lists
+
+Unordered list:
+- Apple
+- Banana
+- Orange
+
+Ordered list:
+1. First
+2. Second
+3. Third
+
+### Links
+[GitHub](https://github.com)
+
+### Images
+![Logo](image.png)
+
+### Code
+
+Inline code:
+`git status`
+
+Code Block:
+```bash
+git status
+
+
+## Add Files
+git add README.md
+git add .
+
+## Commit
+git commit -m "Initial commit"
+
+## Push
+git push
+
+## Branches
+git branch new-branch
+git checkout new-branch
+git branch
+git branch -d new-branch
+
+---
+
+### Check status:
+```bash
+git status
