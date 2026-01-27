@@ -1,2 +1,24 @@
-# Prueba_Web2
-Repositorio de prueba para el grupo 461 de Diseño de aplicaciones Web
+### Student Information
+
+Name: Alan Santiago Alvarado Franco
+Registration Number: 2956906
+Degree: __________________________
+Semester: __________________________
+Subject: Application Web Design
+
+
+### What is Markdown?
+
+Markdown is a lightweight markup language used to format text in a simple and readable way.
+It allows users to create structured documents using plain text with special symbols for titles, lists, links, and emphasis.
+
+## Markdown is commonly used in:
+
+Documentation files (such as README.md)
+
+GitHub repositories
+
+Blogs and technical notes
+
+Its main advantage is that it is easy to read and write without needing complex formatting tools.
+Markdown helps developers and students keep their projects organized and well documented.
