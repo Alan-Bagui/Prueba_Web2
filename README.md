@@ -7,7 +7,7 @@
 
 ## Subject Information
 - **Subject:** Application Web Design  
-- **Professor:**  
+- **Professor:** Luis Fernando Buelna Ugalde
 
 ## What is Markdown?
 
